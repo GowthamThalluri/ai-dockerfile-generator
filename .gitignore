@@ -1,4 +1,4 @@
-.venv/
+i.venv/
 venv/
 __pycache__/
 *.py[cod]
@@ -9,3 +9,12 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+# Maven build artifacts
+**/target/
+
+# Failed AI-generated candidates
+Dockerfile.generated.candidate
+
+# Python cache
+__pycache__/
+*.py[cod]
